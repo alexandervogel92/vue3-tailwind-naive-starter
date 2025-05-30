@@ -1,0 +1,11 @@
+/* Zentrale Design-Tokens */
+:root {
+    --color-header: #c70247;  /* H1-Farbe (helles Theme)   */
+    --radius-base:        .5rem;
+    /*--font-body:          "Inter", sans-serif;*/
+}
+
+/* Dark-Palette (optional) */
+.tw-dark {
+    --color-header:       #b498ff;  /* H1-Farbe (Dark-Mode)      */
+}

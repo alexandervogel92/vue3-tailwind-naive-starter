@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './tokens.css';
+
+@layer base {
+  .n-h1 {
+    color: var(--color-header);
+    font-weight: 700;
+    @apply tw-text-4xl md:tw-text-5xl;
+  }
+}
